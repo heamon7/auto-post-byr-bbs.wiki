@@ -1,3 +1,6 @@
+### auto-post-byr-bbs.py
+
+```
 # -*- coding: utf-8 -*-
 import os
 import time
@@ -53,3 +56,4 @@ for board_id in board_list:
     res = requests.post(request_url, data=formdata, cookies=login_res.cookies, headers=headers)
     print res.content
     time.sleep(10)
+```
